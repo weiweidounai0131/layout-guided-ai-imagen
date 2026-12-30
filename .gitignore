@@ -27,3 +27,12 @@ Thumbs.db
 # Development evidence and internal handoff notes (not published)
 docs/evidence/
 HANDOFF_V1.1.md
+
+# Local secrets and credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
